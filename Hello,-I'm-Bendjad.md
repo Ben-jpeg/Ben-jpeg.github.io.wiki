@@ -11,4 +11,8 @@ HTML, CSS, Javascript, SQL, PHP
 I learning actually Java & Nodejs in plus.
 
 
+
+UX/UI:
+Figma
+
 I want for the future, to work on a good environnement and go deep into the languages learning, being really complete about Javascript by example.
